@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Tally Key</string>
+    <string name="generate">Generate</string>
+    <string name="enter_imei">Enter IMEI</string>
+    <string name="copy_paste_following_generated_key_and_share_it">Copy/Paste Following Generated key and share it</string>
+    <string name="key">Key</string>
+</resources>
